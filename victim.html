@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victim Dashboard | Report Crime</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header class="nav">
+            <h2 class="title-gradient">Victim Portal</h2>
+            <a href="index.html" class="logout-link">Secure Logout</a>
+        </header>
+
+        <div class="glass-card">
+            <h3 style="margin-bottom: 2rem;">File a New Incident Report</h3>
+            <form id="crimeForm">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                    <div class="form-group">
+                        <label for="name">Reported By (Name)</label>
+                        <input type="text" id="name" placeholder="Full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Incident Image Evidence</label>
+                        <input type="file" id="imageInput" accept="image/*" class="form-control-file">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Incident Location (Search OR Select on Map)</label>
+                    <input type="text" id="location" placeholder="City, Street, or Landmark" required>
+                </div>
+
+                <div id="map-container" style="margin-bottom: 1.5rem;">
+                    <label style="margin-bottom: 0.5rem; display: block;">Pinpoint Location on Map</label>
+                    <div id="map" style="height: 300px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);"></div>
+                    <input type="hidden" id="lat">
+                    <input type="hidden" id="lng">
+                </div>
+
+                <div class="form-group">
+
+                <div class="form-group">
+                    <label for="time">Approximate Time</label>
+                    <input type="datetime-local" id="time" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Detailed Description</label>
+                    <textarea id="description" rows="5"
+                        placeholder="Describe what happened. Be as specific as possible..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary"
+                    style="margin-top: 1rem; width: auto; padding-left: 2rem; padding-right: 2rem;">Submit Encrypted
+                    Report</button>
+            </form>
+            <p id="statusMsg" style="margin-top: 1.5rem; font-weight: 500;" class="hidden"></p>
+        </div>
+
+        <!-- Messaging System -->
+        <div class="glass-card" style="margin-top: 2rem;">
+            <h3>Secure Communication Channel</h3>
+            <div id="chatHistory" style="height: 200px; overflow-y: auto; background: rgba(0,0,0,0.2); border-radius: 8px; padding: 1rem; margin: 1rem 0; display: flex; flex-direction: column; gap: 0.5rem;">
+                <!-- Messages will appear here -->
+            </div>
+            <div class="form-group" style="display: flex; gap: 1rem;">
+                <input type="text" id="victimMsgInput" placeholder="Type a message to the authority..." style="flex: 1;">
+                <button id="sendMsgBtn" class="btn btn-primary" style="width: auto; padding: 0.5rem 2rem;">Send</button>
+            </div>
+        </div>
+    </div>
+    <script src="https://maps.googleapis.com/maps/api/js?callback=initMap" async defer></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

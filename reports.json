@@ -1,0 +1,61 @@
+[
+  {
+    "id": 1776189416507,
+    "name": "John Doe",
+    "location": "Central Park",
+    "time": "2024-04-14T12:00",
+    "description": "There was a brutal attack in the park. I need help, I am very afraid.",
+    "classification": "Restricted Crime",
+    "sentiment": "Negative",
+    "timestamp": "2026-04-14T17:56:56.507Z"
+  },
+  {
+    "id": 1776314736459,
+    "name": "varshini",
+    "location": "samayapuram",
+    "time": "2006-12-31T03:04",
+    "description": "i meet a crime scene",
+    "classification": "Normal Crime",
+    "sentiment": "Positive",
+    "timestamp": "2026-04-16T04:45:36.451Z"
+  },
+  {
+    "id": 1776317850108,
+    "name": "haripriya",
+    "location": "chennai ,anna nagar",
+    "time": "2022-03-12T05:07",
+    "description": "i met a accident in chennai",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "imageUrl": "/uploads/1776317850077.jpg",
+    "classification": "Normal Crime",
+    "sentiment": "Positive",
+    "timestamp": "2026-04-16T05:37:30.105Z"
+  },
+  {
+    "id": 1776353312769,
+    "name": "Abinaya",
+    "location": "puducherry,main steet",
+    "time": "2025-12-23T03:04",
+    "description": "i eat icream",
+    "lat": 11.739239808217189,
+    "lng": 79.50340021145128,
+    "imageUrl": "/uploads/1776353312730.jpg",
+    "classification": "Normal Crime",
+    "sentiment": "Positive",
+    "timestamp": "2026-04-16T15:28:32.766Z"
+  },
+  {
+    "id": 1777641052432,
+    "name": "ashoke",
+    "location": "chennai,anna Nagar",
+    "time": "2026-04-23T23:04",
+    "description": "i saw a accident ing anna nagar",
+    "lat": null,
+    "lng": null,
+    "imageUrl": "/uploads/1777641052418.jpg",
+    "classification": "Normal Crime",
+    "sentiment": "Positive",
+    "timestamp": "2026-05-01T13:10:52.430Z"
+  }
+]

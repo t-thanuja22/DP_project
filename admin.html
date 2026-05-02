@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Intel | Crime Analysis</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header class="nav">
+            <h2 class="title-gradient">Intelligence Dashboard</h2>
+            <a href="index.html" class="logout-link" id="logoutBtn">Secure Logout</a>
+        </header>
+
+        <div class="glass-card" style="padding: 1.5rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                <h3>Active Incident Reports</h3>
+                <button class="btn btn-primary" id="refreshBtn" style="width: auto; font-size: 0.875rem;">Sync
+                    Data</button>
+            </div>
+
+            <div style="overflow-x: auto;">
+                <table id="reportsTable">
+                    <thead>
+                        <tr>
+                            <th>Victim Name</th>
+                            <th>Location</th>
+                            <th>Time</th>
+                            <th>Classification</th>
+                            <th>Sentiment</th>
+                            <th>Evidence</th>
+                            <th>Map</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="reportsBody">
+                        <!-- Data will be injected here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Messaging Center -->
+        <div class="glass-card" style="margin-top: 2rem;">
+            <h3>Message Center</h3>
+            <div id="adminChatHistory" style="height: 300px; overflow-y: auto; background: rgba(0,0,0,0.2); border-radius: 8px; padding: 1rem; margin: 1rem 0; display: flex; flex-direction: column; gap: 0.5rem;">
+                <!-- Messages will appear here -->
+            </div>
+            <div class="form-group" style="display: flex; gap: 1rem;">
+                <input type="text" id="adminMsgInput" placeholder="Type a reply to victims..." style="flex: 1;">
+                <button id="adminSendMsgBtn" class="btn btn-primary" style="width: auto; padding: 0.5rem 2rem;">Reply</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for Description -->
+    <div id="descModal" class="hidden"
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 100; display: flex; justify-content: center; align-items: center;">
+        <div class="glass-card" style="max-width: 600px; width: 90%;">
+            <h3>Incident Detail</h3>
+            <p id="modalText" style="margin-top: 1rem; line-height: 1.6; color: var(--text-main);"></p>
+            <button class="btn btn-danger" onclick="document.getElementById('descModal').classList.add('hidden')"
+                style="margin-top: 2rem; width: auto;">Close</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
